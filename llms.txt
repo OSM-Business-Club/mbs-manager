@@ -1,0 +1,28 @@
+# MBS Manager
+
+> Scuola per manager, responsabili di reparto e prime linee aziendali. È organizzata da OSM Partner Bologna e OSM Partner MC2.
+
+- Formato: una giornata al mese in aula, un martedì, 10:00–18:30
+- Start-Up per i nuovi manager: fondamenti del metodo di studio e della tecnologia, due momenti (2 giorni e 3 giorni), una ogni trimestre in ognuna delle due sedi: OSM Partner Bologna, Via Persicetana Vecchia 24, Bologna; OSM Partner MC2, Via Castellana 94/B, Martellago (VE)
+- In azienda: supporto del consulente di riferimento, almeno mezza giornata al mese
+- Sede: Zanhotel & Meeting Centergross, Via Saliceto 8, Bentivoglio (BO)
+- Date 2027: 26 gennaio (Da collega a capo), 23 febbraio, 23 marzo (I numeri del manager), 27 aprile, 25 maggio, 22 giugno, 27 luglio, 28 settembre, 19 ottobre, 23 novembre, 14 dicembre
+- Studio: Organizzazione, Gestione del tempo, Delega, Relazioni con il team, HR e selezione, Comunicazione, Vendite, Marketing, Controllo di gestione
+- Contatti: Area Emilia l.gorgo@osmpartnerbologna.it, Area Triveneto m.brossa@osmpartnermc2.com
+
+## Pagine
+
+- [MBS Manager | La scuola per i manager e le prime linee aziendali](https://osm-business-club.github.io/mbs-manager/): Una giornata al mese, studio personalizzato, esercitazioni pratiche e manuali dedicati a chi guida le persone in azienda e a chi vuole arrivarci.
+- [Come funziona MBS Manager | Scuola, manager e titolare](https://osm-business-club.github.io/mbs-manager/per-i-manager.html): Una giornata al mese in aula, studio personale, il consulente in azienda almeno mezza giornata al mese e il confronto continuo con il titolare.
+- [Calendario 2027](https://osm-business-club.github.io/mbs-manager/calendario.html): Le undici giornate 2027 di MBS Manager: sempre di martedì, dalle 10:00 alle 18:30, allo Zanhotel & Meeting Centergross di Bentivoglio (Bologna).
+- [Blog per manager e responsabili di reparto](https://osm-business-club.github.io/mbs-manager/blog.html): Guide pratiche per chi guida un reparto: delega, richiami, motivazione, riunioni, gestione del tempo, numeri e rapporto con il titolare.
+- [Come delegare ai collaboratori: che cosa, a chi e come](https://osm-business-club.github.io/mbs-manager/blog-come-delegare.html): Come delegare senza finire per rifare tutto: quali attività affidare, come scegliere la persona, che cosa dire e quando controllare.
+- [Da collega a capo: come gestire gli ex colleghi](https://osm-business-club.github.io/mbs-manager/blog-da-collega-a-capo.html): Sei stato promosso e ora guidi i tuoi ex colleghi? Come comportarti nelle prime settimane: colloqui, regole, delega e accordi con il titolare.
+- [Come richiamare un collaboratore, passo per passo](https://osm-business-club.github.io/mbs-manager/blog-richiamare-un-collaboratore.html): Come fare un richiamo a un collaboratore con rispetto: prepararsi, che cosa dire per primo, come ascoltare e come chiudere con un accordo.
+- [Quali numeri deve guardare un responsabile di reparto](https://osm-business-club.github.io/mbs-manager/blog-numeri-del-reparto.html): Quantità, qualità e tempi: come scegliere le statistiche del reparto, leggerne l'andamento e usarle per decidere insieme al titolare.
+- [Riunione di reparto: come organizzarla in 30 minuti](https://osm-business-club.github.io/mbs-manager/blog-riunione-di-reparto.html): Un ordine del giorno pronto per una riunione di reparto di 30 minuti: numeri, un solo problema, decisioni scritte con persona e data.
+- [Come motivare i collaboratori oltre allo stipendio](https://osm-business-club.github.io/mbs-manager/blog-motivare-i-collaboratori.html): Che cosa può fare un responsabile per motivare i collaboratori quando non decide gli stipendi: riconoscimento, crescita, chiarezza e ascolto.
+- [Gestione del tempo per manager: priorità e urgenze](https://osm-business-club.github.io/mbs-manager/blog-gestione-del-tempo-per-manager.html): Come organizza la settimana chi guida un reparto: scegliere le priorità, proteggere il tempo per farle e ridurre le interruzioni.
+- [Come dire al titolare che non sei d'accordo](https://osm-business-club.github.io/mbs-manager/blog-non-sei-d-accordo-con-il-titolare.html): Come dissentire con il titolare senza rovinare il rapporto: quando parlargli, come portare fatti e proposte e che cosa fare dopo la decisione.
+- [Glossario del manager: le parole da conoscere](https://osm-business-club.github.io/mbs-manager/glossario.html): Delega, margine, statistica, prima linea, turnover: 17 parole che un responsabile di reparto usa ogni giorno, spiegate in modo semplice.
+- [Check-up del manager: scopri su che cosa lavorare](https://osm-business-club.github.io/mbs-manager/autovalutazione.html): Un check-up per manager e responsabili di reparto: dieci aree, una domanda per volta, con punti forti, priorità e la prima azione da fare.
