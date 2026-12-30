@@ -131,3 +131,11 @@ footer{background:var(--notte);color:#c3cce2;padding:64px 0 32px}footer .wrap{di
 .unito{white-space:nowrap}footer .societa{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:16px 40px;border-top:1px solid #ffffff26;padding-top:24px;font-size:14px;line-height:1.6}footer .societa p{margin:0;max-width:none}footer .societa strong{display:block;color:#fff}footer .societa a{overflow-wrap:anywhere}@media(max-width:800px){footer .societa{grid-template-columns:1fr}}
 .testa .btn.area{background:none;border-color:var(--blu);color:var(--blu)}.testa .btn.area:hover{background:var(--blu);color:#fff}.home .testa .btn.area{border-color:#ffffff99;color:#fff}.home .testa .btn.area:hover{background:#fff;color:var(--blu)}.testa .btn{white-space:nowrap}.titolare .gia{margin-top:22px;max-width:30em}
 @media(min-width:1061px){.testa .btn.area{margin-right:-10px}}@media(min-width:1061px) and (max-width:1120px){.testa nav{gap:16px}.testa nav a:not(.btn){font-size:.9rem}.testa .btn{padding:0 13px;font-size:.88rem}.logo img{width:130px}}
+/* Telefono e tablet: Area clienti sempre visibile accanto al menu, piè di pagina su due colonne */
+.area-tel{display:none}
+@media(max-width:1060px){.testa .wrap{gap:8px}.area-tel{display:inline-flex;align-items:center;gap:7px;min-height:44px;margin-left:auto;padding:0 12px;border-radius:10px;background:var(--fuc);color:#fff;font:600 .9rem Montserrat,sans-serif;text-decoration:none;white-space:nowrap}.menu-btn{padding:0 14px;font-size:.9rem}}
+@media(max-width:560px){.logo img{width:124px}.testa .wrap{height:68px}.testa nav{inset:69px 0 0}.testa nav a:not(.btn){font-size:1.25rem;padding:14px 0}.testa .btn{margin-top:16px}
+footer{padding-top:48px}footer .wrap{gap:32px}footer nav{grid-template-columns:1fr 1fr;gap:4px 20px}footer nav a{padding:10px 0}footer .fine .ck-link{margin-left:0;display:block;min-height:44px}
+.hero .testo{padding:40px 0 36px}.hero .segno{height:190px}.hero p{margin:18px 0 26px;font-size:1.14rem}}
+@media(max-width:379px){.area-tel svg{display:none}.area-tel{padding:0 10px;font-size:.82rem}.menu-btn{padding:0 10px;font-size:.82rem}.logo img{width:104px}}
+.fondo-ps .btn{text-align:center}
