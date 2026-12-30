@@ -67,7 +67,9 @@ main>.dove{background:var(--nebbia)}.mappa{height:380px;border-radius:18px;overf
 /* percorso: quattro carte che si sovrappongono scorrendo */
 .percorso h2{max-width:14em;margin-bottom:44px}.carte{display:grid;gap:24px}
 .carta{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,80px);align-items:center;min-height:min(560px,calc(100svh - 190px));padding:clamp(28px,4.4vw,64px);border-radius:26px;background:var(--abisso);color:#ccd5ea;transform-origin:50% 0}
-@media(min-height:640px){.moto .carta{position:sticky;top:calc(100px + var(--n)*14px);transform:scale(calc(1 - var(--p,0)*.06))}}
+/* --fermo lo calcola moto.js: se la carta è più alta della finestra si ferma solo quando se ne vede la fine, così l'effetto c'è su ogni schermo */
+.moto .carta{position:sticky;top:var(--fermo,calc(100px + var(--n)*14px));transform:scale(calc(1 - var(--p,0)*.06))}
+@media(max-height:700px) and (min-width:861px){.carta{padding-block:26px;min-height:min(560px,calc(100svh - 150px))}.carta h3{margin:10px 0 10px}.carta p{font-size:1.08rem;line-height:1.5}.carta .resta{margin-top:18px}.carta svg{max-height:calc(100svh - 215px)}.cifra{width:44px;height:44px}}
 .carta h3{color:inherit;font-size:clamp(1.8rem,3.2vw,2.9rem);margin:14px 0 16px}.carta.k0 h3,.carta.k1 h3,.carta.k3 h3{color:#fff}.carta p{font-size:1.15rem;max-width:29em}
 .cifra{font:700 1.3rem Montserrat;display:grid;place-items:center;width:52px;height:52px;border-radius:12px;background:var(--fuc);color:#fff}
 .carta .resta{margin-top:30px;font:600 1.12rem/1.4 Montserrat;color:#fff}.resta span{display:block;font:500 1rem Hanken;margin-bottom:3px;color:#ccd5ea}
@@ -84,9 +86,8 @@ main>.dove{background:var(--nebbia)}.mappa{height:380px;border-radius:18px;overf
 .moto .carta.visto :is(.ok,.riga-l,.curva,.rami){stroke-dashoffset:0}
 .moto .carta :is(.voce circle,.fum,.pun,.pers){transform-box:fill-box;transform-origin:center;transform:scale(0);transition:transform .7s calc(.2s + var(--k,0)*.16s) var(--out)}.moto .carta.visto :is(.voce circle,.fum,.pun,.pers){transform:none}
 @media(max-width:860px){.carta{grid-template-columns:minmax(0,1fr);gap:22px;border-radius:20px;min-height:0;align-content:start}.carta svg{max-height:200px}.carta h3{margin:12px 0 8px}.carta p{font-size:1.05rem}.carta .resta{margin-top:16px}.cifra{width:42px;height:42px}}
-@media(max-height:720px) and (max-width:860px){.moto .carta{position:relative;top:0;transform:none}}
 /* manuale collegato a un'area */
-.manuale{margin-top:18px;padding:12px 18px;border-radius:10px;background:var(--nebbia)}.foglio .manuale ul{display:flex;flex-wrap:wrap;gap:2px 28px}.foglio .manuale li{border:0;padding:0;font:700 1.1rem Montserrat;color:var(--blu);animation:none!important}
+.manuale{margin-top:18px;padding:12px 18px;border-radius:10px;background:var(--nebbia)}.foglio .manuale ul{display:flex;flex-wrap:wrap;gap:2px 28px}.foglio .manuale li{display:flex;align-items:center;gap:16px;max-width:260px;border:0;padding:0;font:700 1.1rem Montserrat;color:var(--blu);animation:none!important}
 /* come funziona */
 .dialogo{margin:0;display:grid;gap:12px}.dialogo figcaption{font-size:.98rem;color:#56627f;margin-bottom:4px}
 .bat{max-width:80%;padding:16px 22px 18px;border-radius:18px;background:#dfe4f1;border-bottom-left-radius:4px}.bat b{font:700 .98rem Montserrat;color:var(--blu)}.bat p{font-size:1.14rem;line-height:1.45;color:var(--blu);margin-top:2px}
@@ -100,8 +101,8 @@ main>.mese3{background:radial-gradient(50% 60% at 92% 8%,#41235f 0,transparent 7
 .frase{font:600 clamp(1.2rem,1.9vw,1.55rem)/1.3 Montserrat;color:var(--blu);letter-spacing:-.015em}.capita h3{color:var(--fuc);margin-bottom:3px}
 .capita li:after{content:"";position:absolute;left:0;top:-1px;height:3px;width:100%;background:var(--fuc);transform:scaleX(0);transform-origin:0 50%;transition:transform .6s var(--out)}.capita li:hover:after{transform:none}
 @media(max-width:860px){.fasi{display:none}.corsia{display:none;grid-template-columns:1fr;gap:18px;padding:26px 22px}.corsia.scelta{display:grid}.corsia div span{display:block;font:700 1.05rem Montserrat;margin-bottom:3px}.capita li{grid-template-columns:1fr;gap:12px}.bat{max-width:90%}.mese3 .ruoli{margin:0;padding-inline:0;flex-wrap:wrap}}
-.libri i{max-width:168px}.libri i:nth-child(4){background:var(--fuc);color:rgba(255,255,255,.2)}
-@media(max-width:560px){.libri{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:0}.libri i{max-width:none;aspect-ratio:3/2.6}.libri b{font-size:.86rem;left:12px;top:14px;right:8px}.m2:hover .libri i:nth-child(n){transform:none}}
+.libri{margin-bottom:0}.libri i,.libri i:nth-child(2){max-width:176px;aspect-ratio:auto;background:none}img.cop{display:block;width:100%;height:auto;aspect-ratio:420/594;object-fit:cover;border-radius:6px}
+@media(max-width:560px){.libri{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:0}.libri i,.libri i:nth-child(2){max-width:none}.m2:hover .libri i:nth-child(n){transform:none}}
 /* consulente in azienda */
 .griglia .m5{grid-column:1/-1;order:4;min-height:0;flex-direction:row;align-items:center;gap:clamp(28px,5vw,80px);background:var(--blu);color:#d5dcee}.m5 h3{color:#fff;font-size:clamp(1.6rem,2.4vw,2.1rem)}.griglia .m5>div p{max-width:36em;font-size:1.12rem}
 .mezza{flex:none;color:#fff;font-weight:600;border-left:4px solid var(--fuc);padding-left:28px}.mezza span{display:block}.mezza b{display:block;font:700 clamp(1.9rem,3.2vw,2.9rem)/1.15 Montserrat;letter-spacing:-.03em;white-space:nowrap}
@@ -126,3 +127,10 @@ main>.mese3{background:radial-gradient(50% 60% at 92% 8%,#41235f 0,transparent 7
 @media(max-width:860px){.startup .due{grid-template-columns:minmax(0,1fr);gap:44px}}@media(max-width:560px){.sedi-su{grid-template-columns:1fr;gap:22px}.startup .btn{width:100%}.rampa text{font-size:52px}}
 
 .startup .nb,.startup h2 span{white-space:nowrap}
+
+.manuale .cop{width:84px;flex:none;box-shadow:0 8px 20px rgba(8,35,91,.2)}.foglio .manuale ul{gap:16px 34px;margin-top:12px}
+
+/* cursore: ago di bussola nei colori del logo, con i trattini su ciò che si può cliccare. Solo con il mouse; nei campi resta quello per scrivere */
+@media(hover:hover) and (pointer:fine){:root{--cur:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cpath d='M3 3 11 28 15.5 16.5 27.5 11.5z' fill='%23fff' stroke='%23fff' stroke-width='3.4' stroke-linejoin='round'/%3E%3Cpath d='M3 3 11 28 15.5 16.5z' fill='%2308235b'/%3E%3Cpath d='M3 3 15.5 16.5 27.5 11.5z' fill='%23b3458c'/%3E%3C/svg%3E") 3 3,auto;--cur-link:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Cpath d='M2 10.5 6 10.5M10.5 2V6M3.8 3.8 6.8 6.8' stroke='%23fff' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M2 10.5 6 10.5M10.5 2V6M3.8 3.8 6.8 6.8' stroke='%23b3458c' stroke-width='2.4' stroke-linecap='round'/%3E%3Cg transform='translate(7 7)'%3E%3Cpath d='M3 3 11 28 15.5 16.5 27.5 11.5z' fill='%23fff' stroke='%23fff' stroke-width='3.4' stroke-linejoin='round'/%3E%3Cpath d='M3 3 11 28 15.5 16.5z' fill='%23b3458c'/%3E%3Cpath d='M3 3 15.5 16.5 27.5 11.5z' fill='%2308235b'/%3E%3C/g%3E%3C/svg%3E") 10 10,pointer}
+html{cursor:var(--cur)}:is(a,button,summary,select,label,[role=button],input[type=checkbox],input[type=radio],.scelte span):not(:disabled),:is(a,button,summary,label):not(:disabled) *{cursor:var(--cur-link)!important}
+:is(input:not([type=checkbox],[type=radio]),textarea){cursor:text!important}}

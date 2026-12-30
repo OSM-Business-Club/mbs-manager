@@ -16,6 +16,11 @@
   // Scorrimento: filo in alto, carte del percorso, parole
   var filo = document.createElement('i'); filo.className = 'filo'; $('.testa').appendChild(filo);
   var corsa = $('.corsa>div'), chiesto = false, carte = $$('.carta');
+  // dove si ferma ogni carta: sotto la testata, oppure più in su se la finestra è bassa, così si legge tutta prima che arrivi la successiva
+  function ferma() {
+    var alta = document.documentElement.clientHeight, bassa = alta < 700, t = $('.testa').offsetHeight;
+    carte.forEach(function (c, i) { var su = bassa ? t + 10 + i * 8 : t + 24 + i * 14; c.style.setProperty('--fermo', Math.min(su, alta - c.offsetHeight - 12) + 'px'); });
+  }
   function disegna() {
     chiesto = false;
     var h = document.documentElement; filo.style.transform = 'scaleX(' + (h.scrollTop / Math.max(1, h.scrollHeight - innerHeight)) + ')';
@@ -25,7 +30,7 @@
     if (corsa) { var c = corsa.parentNode.getBoundingClientRect(); if (c.bottom > -50 && c.top < innerHeight + 50) corsa.style.transform = 'translateX(' + (-(innerHeight - c.top) * .85) + 'px)'; }
   }
   function chiedi() { if (!chiesto) { chiesto = true; requestAnimationFrame(disegna); } }
-  addEventListener('scroll', chiedi, { passive: true }); addEventListener('resize', chiedi); disegna();
+  addEventListener('scroll', chiedi, { passive: true }); addEventListener('resize', function () { ferma(); chiedi(); }); addEventListener('load', function () { ferma(); chiedi(); }); if (document.fonts) document.fonts.ready.then(ferma); ferma(); disegna();
 
   // Luce sulle carte
   $$('.griglia article').forEach(function (a) { a.addEventListener('pointermove', function (e) { var r = a.getBoundingClientRect(); a.style.setProperty('--x', e.clientX - r.left + 'px'); a.style.setProperty('--y', e.clientY - r.top + 'px'); }); });
