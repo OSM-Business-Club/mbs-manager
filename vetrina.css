@@ -128,9 +128,24 @@ main>.mese3{background:radial-gradient(50% 60% at 92% 8%,#41235f 0,transparent 7
 
 .startup .nb,.startup h2 span{white-space:nowrap}
 
-.manuale .cop{width:84px;flex:none;box-shadow:0 8px 20px rgba(8,35,91,.2)}.foglio .manuale ul{gap:16px 34px;margin-top:12px}
+.manuale .volume{width:88px;flex:none}.foglio .manuale ul{gap:16px 34px;margin-top:12px}
 
 /* cursore: ago di bussola nei colori del logo, con i trattini su ciò che si può cliccare. Solo con il mouse; nei campi resta quello per scrivere */
 @media(hover:hover) and (pointer:fine){:root{--cur:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cpath d='M3 3 11 28 15.5 16.5 27.5 11.5z' fill='%23fff' stroke='%23fff' stroke-width='3.4' stroke-linejoin='round'/%3E%3Cpath d='M3 3 11 28 15.5 16.5z' fill='%2308235b'/%3E%3Cpath d='M3 3 15.5 16.5 27.5 11.5z' fill='%23b3458c'/%3E%3C/svg%3E") 3 3,auto;--cur-link:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Cpath d='M2 10.5 6 10.5M10.5 2V6M3.8 3.8 6.8 6.8' stroke='%23fff' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M2 10.5 6 10.5M10.5 2V6M3.8 3.8 6.8 6.8' stroke='%23b3458c' stroke-width='2.4' stroke-linecap='round'/%3E%3Cg transform='translate(7 7)'%3E%3Cpath d='M3 3 11 28 15.5 16.5 27.5 11.5z' fill='%23fff' stroke='%23fff' stroke-width='3.4' stroke-linejoin='round'/%3E%3Cpath d='M3 3 11 28 15.5 16.5z' fill='%23b3458c'/%3E%3Cpath d='M3 3 15.5 16.5 27.5 11.5z' fill='%2308235b'/%3E%3C/g%3E%3C/svg%3E") 10 10,pointer}
 html{cursor:var(--cur)}:is(a,button,summary,select,label,[role=button],input[type=checkbox],input[type=radio],.scelte span):not(:disabled),:is(a,button,summary,label):not(:disabled) *{cursor:var(--cur-link)!important}
 :is(input:not([type=checkbox],[type=radio]),textarea){cursor:text!important}}
+
+/* manuali come libri veri: copertina, taglio delle pagine e ombra a terra */
+.volume{--d:15px;position:relative;display:block;perspective:900px;padding:0 8% 10px 0}.volume:after{content:"";position:absolute;left:3%;right:0;bottom:0;height:16px;background:radial-gradient(50% 50% at 50% 50%,rgba(5,24,66,.42),transparent);z-index:-1}.volume{z-index:0}
+.volume>span{display:block;position:relative;transform-style:preserve-3d;transform:rotateY(-26deg);transition:transform .7s var(--out)}
+.volume .cop{border-radius:2px 3px 3px 2px;transform:translateZ(calc(var(--d)/2));box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+.volume>span:before{content:"";position:absolute;top:1.4%;bottom:1.4%;right:calc(var(--d)/-2 + 1px);width:var(--d);transform:rotateY(90deg);background:repeating-linear-gradient(90deg,#fff 0 1px,#d9dce6 1px 2px)}
+.volume>span:after{content:"";position:absolute;inset:0;transform:translateZ(calc(var(--d)/2 + .3px));border-radius:2px 3px 3px 2px;background:linear-gradient(90deg,rgba(255,255,255,.2) 0,rgba(0,0,0,.22) 2.5%,rgba(255,255,255,.14) 5%,transparent 9%,transparent 70%,rgba(255,255,255,.1));pointer-events:none}
+.manuale .volume,.man-cop .volume{--d:10px}.libri i,.libri i:nth-child(2){box-shadow:none!important;overflow:visible;transform:none!important}
+@media(hover:hover){.libri i:hover .volume>span,.manuale li:hover .volume>span,.man-cop .volume:hover>span{transform:rotateY(-6deg) translateY(-6px)}}
+
+/* "Da dove parti?": foto di sfondo, sfumata nel colore della scheda dove c'è il testo */
+.porte a{--tinta:8,35,91;background:rgb(var(--tinta))}.porte a:nth-child(2){--tinta:147,50,111;background:rgb(var(--tinta))}.porte a:nth-child(3){--tinta:5,18,50;background:rgb(var(--tinta))}
+.porte img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 12%;transition:transform 1s var(--out)}.porte a:hover img{transform:scale(1.05)}
+.porte a:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(var(--tinta),.12) 0,rgba(var(--tinta),.3) 28%,rgba(var(--tinta),.9) 56%,rgb(var(--tinta)) 78%)}.porte a>:is(h3,p,span){z-index:2}
+@media(max-width:860px){.porte a{min-height:400px}}
