@@ -9,7 +9,7 @@
   function vedi(sel, cl) { $$(sel).forEach(function (e) { e.classList.add('vedi'); if (cl) e.classList.add(cl); e.style.setProperty('--i', Array.prototype.indexOf.call(e.parentNode.children, e) % 6); oss.observe(e); }); }
   vedi('.righe>*, .porte>a, .info .wrap>div, .griglia article, .nastro li, .capita li, .bat, .corsia, .titolare li, details, #modulo, .righe-art li, .ck-misura li, .breve-mbs dl>div, .parole-b li, .team li:not(.grande)');
   vedi('.in-aula li, .grande', 'taglia');
-  $$('.carta, .salita').forEach(function (e) { oss2.observe(e); });
+  $$('.carta').forEach(function (e) { oss2.observe(e); });
   // chi arriva con un collegamento diretto (es. #contatti) vede subito la sezione
   if (location.hash.length > 1) { var arrivo = document.getElementById(location.hash.slice(1)); if (arrivo) $$('.vedi', arrivo).forEach(function (e) { e.classList.add('visto'); }); }
 
